@@ -1,0 +1,11 @@
+[project]
+name = "fortress"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.fort]
+path = "contracts/fort.clar"
+depends_on = []
